@@ -1,4 +1,4 @@
-FROM node:lts AS base
+FROM node:24 AS base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN corepack enable && corepack prepare pnpm@10.10.0 --activate
@@ -13,7 +13,7 @@ WORKDIR /app
 COPY . .
 RUN pnpm build
 
-FROM node:lts-slim AS deploy
+FROM node:24-slim AS deploy
 WORKDIR /app
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
