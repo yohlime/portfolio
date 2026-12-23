@@ -6,5 +6,9 @@ overrides:
   http-cache-semantics: '>=4.3.0'
   smol-toml: '>=1.9.0'
   source-map-js: '>=1.2.2'
+  css-what: '>=8.1.0'
+  domutils: '>=4.1.0'
+  'semver@>=6.0.0 <6.3.2': '>=6.3.2 <7.0.0'
+  'semver@>=7.0.0 <7.8.6': '>=7.8.6'
 onlyBuiltDependencies:
   - esbuild
